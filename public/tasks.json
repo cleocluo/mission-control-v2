@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "TASK-1",
+      "content": "Define the Mission Statement for Cluo",
+      "assignee": "Caiu",
+      "status": "Done"
+    },
+    {
+      "id": "TASK-2",
+      "content": "Build the foundational 'Team' and 'Task Board' components for Mission Control v2",
+      "assignee": "Cleo",
+      "status": "In Progress"
+    },
+    {
+      "id": "TASK-3",
+      "content": "Source 100+ Sydney roofers for the sales pipeline",
+      "assignee": "Shree",
+      "status": "Todo"
+    },
+    {
+      "id": "TASK-4",
+      "content": "Make 30-50 cold calls per day",
+      "assignee": "Caiu",
+      "status": "Todo"
+    }
+  ]
+}
